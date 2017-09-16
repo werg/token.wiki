@@ -14,7 +14,7 @@ A dizzying array of highly advanced techniques from cryptography and distributed
 
 (Even if some currencies do not make these exact technical choices, the overall public trust in the value and validity of cryptocurrencies as a whole has been based on these attributes.)
 
-We will examine how these facets of trust are playing out in practice and arrive at a motivation for Token and its model of currency and distributed consensus. Token is intended to complement the design decisions made in the popular cryptocurrencies such as Bitcoin or Ethereum, with a different set of objectives and trade-offs.
+We will examine how these facets of trust are playing out in practice and arrive at a motivation for Token and its model of currency and distributed consensus. Token is intended to complement the design decisions made in popular cryptocurrencies such as Bitcoin or Ethereum, with a different set of objectives and trade-offs.
 
 ## Motivation
 
