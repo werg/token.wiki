@@ -16,18 +16,31 @@ A dizzying array of highly advanced techniques from cryptography and distributed
 
 We will examine how these facets of trust are playing out in practice and arrive at a motivation for Token and its model of currency and distributed consensus. Token is intended to complement the design decisions made in popular cryptocurrencies such as Bitcoin or Ethereum, with a different set of objectives and trade-offs.
 
+
 ## Motivation
+
+### Goals for Token
+
+### Problems in BTC, ETH, etc.
+
+Have been wildly successful, but not usable for currency (size of blockchain, consensus takes time, limits number of transactions, really bad for the environment)
+
+### The Token Way
+
+Focus on eliminating "double spend" has been vastly overblown. We can live with limited double spend, as long as we are resilient.
+
+
+## How to run a Currency
+
+Electable Central Bank board, market makers, floating relative to other currencies
 
 ## Token Architecture
 
 ### Technical Overview
-
 ### Sending Tokens
-
 ### Electing Witnesses
-
+### Generalized Elections
 ### Witness Discovery
-
 ### Protocol Extension
-
 ### Reputation
+### Governance
