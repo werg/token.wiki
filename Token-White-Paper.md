@@ -39,7 +39,8 @@ Electable Central Bank board, market makers, floating relative to other currenci
 ### Technical Overview
 ### Sending Tokens
 ### Electing Witnesses
-### Generalized Elections
+### Generalized Voting
+(veto rights)
 ### Witness Discovery
 ### Protocol Extension
 ### Reputation
