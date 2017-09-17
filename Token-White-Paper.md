@@ -21,16 +21,32 @@ We will examine how these facets of trust are playing out in practice and arrive
 
 ### Goals for Token
 
+
+
 ### Problems in BTC, ETH, etc.
 
-Have been wildly successful, but not usable for currency (size of blockchain, consensus takes time, limits number of transactions, really bad for the environment)
+Bitcoin and Ethereum Have been wildly successful, in terms of their valuation as an asset and market cap. However, they have been _cumbersome to use_ as a commercial currency, due to the size of the blockchain, bandwidth limitations imposed by the consensus protocol and difficulty exchanging with government fiat.
+All these individual concerns aside, the big cryptocurrencies have been a truly **scandalous waste of energy** that is hurting society and our ecosystem as a whole. _Proof-of-stake_ alternatives to the wasteful _Proof-of-work_ approach have been suggested, but as of yet have not seen widespread adoption due to intrinsic difficulties.
+
+Fundamentally, blockchain-based cryptocurrencies were conceived with the goal of being **trust-free**. This approach ends up trying to relegate trust to the realm of externalities only (such as choice of client and network discovery). Particularly, the concept of **reputation** in a repeated game of currency exchange has hardly been employed at all.
+
+Finally, we posit that the focus on eliminating **double spend** has been significantly overblown. It is this focus that directly necessitates having **one centralized blockchain**, from which flow:
+* Complex consensus protocols
+* Wasteful competition to complete the next block
+* Global transaction bandwidth limits
+
+As detailed below, we propose an alternative approach that 
+
 
 ### The Token Way
 
+Token is a non-blockchain cryptocurrency that uses byzantine-fault-tolerant 
 Focus on eliminating "double spend" has been vastly overblown. We can live with limited double spend, as long as we are resilient.
 
 
 ## How to run a Currency
+
+
 
 Electable Central Bank board, market makers, floating relative to other currencies
 
